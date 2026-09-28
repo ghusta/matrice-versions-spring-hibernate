@@ -271,6 +271,24 @@ footnoteref:[spring-jdk-version-range]
 - _Note 4_ : https://spring.io/blog/2021/09/02/a-java-17-and-jakarta-ee-9-baseline-for-spring-framework-6[A Java 17 and Jakarta EE 9 baseline for Spring Framework 6] (2021)
 - _Note 5_ : https://spring.io/blog/2022/03/28/an-update-on-java-17-adoption[An update on Java 17+ adoption] (2022)
 
+=== Matrice compatibilité Spring + Java/Jakarta EE
+
+|===
+| Spring | Java/Jakarta EE
+
+| Spring Framework 7.x
+| Jakarta EE 11-12 (jakarta namespace)
+
+| Spring Framework 6.2
+| Jakarta EE 9-10 (jakarta namespace)
+
+| Spring Framework 5.3
+| Java EE 7-8 (javax namespace)
+
+|===
+
+Source : https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions#javajakarta-ee-versions
+
 === Matrice compatibilité Spring + Hibernate
 
 |===
