@@ -52,6 +52,12 @@ footnote:[https://github.com/spring-projects/spring-framework/issues/35308[Upgra
 |===
 | Hibernate ORM | Java | JPA | Jakarta Persistence | Jakarta Data
 
+| 8.0
+| 17+
+| ❌
+| 4.0
+| 1.1
+
 | 7.4
 | 17+
 | ❌
